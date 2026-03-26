@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# Buildozer
+.buildozer/
+bin/
+*.apk
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db
